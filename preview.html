@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>谭郭義 | AI算法工程师</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,"Microsoft YaHei";
+background:linear-gradient(135deg,#dbeafe,#eff6ff,#eef2ff);
+overflow:hidden;
+}
+
+.page{
+position:absolute;
+width:92%;
+height:86vh;
+top:7vh;
+left:4%;
+background:rgba(255,255,255,0.88);
+border-radius:22px;
+box-shadow:0 20px 50px rgba(0,0,0,0.12);
+padding:22px;
+box-sizing:border-box;
+transform:translateX(120%);
+transition:0.45s;
+overflow:auto;
+}
+
+.page.active{
+transform:translateX(0);
+}
+
+h1{
+color:#1d4ed8;
+margin:10px 0;
+}
+
+h2{
+border-left:5px solid #3b82f6;
+padding-left:10px;
+color:#1e40af;
+margin-top:18px;
+}
+
+.photo{
+width:110px;
+height:110px;
+border-radius:50%;
+border:4px solid white;
+box-shadow:0 10px 25px rgba(59,130,246,0.3);
+object-fit:cover;
+}
+
+.card{
+background:#f1f5f9;
+padding:12px;
+border-radius:12px;
+margin:10px 0;
+}
+
+.tag{
+display:inline-block;
+background:#dbeafe;
+color:#1e3a8a;
+padding:5px 10px;
+border-radius:20px;
+margin:4px;
+font-size:12px;
+}
+
+.nav{
+position:fixed;
+bottom:20px;
+width:100%;
+text-align:center;
+}
+
+button{
+background:#2563eb;
+color:white;
+border:none;
+padding:10px 22px;
+border-radius:20px;
+margin:0 8px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active">
+<img class="photo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAAB..." />
+<h1>谭郭義</h1>
+<h3>AI算法工程师 | 人工智能专业本科</h3>
+<p>湖南工商大学 · 大三在读</p>
+
+<div class="tag">机器学习</div>
+<div class="tag">深度学习</div>
+<div class="tag">计算机视觉</div>
+
+<p>专注AI算法研究与工程落地，具备较强代码能力与项目实践经验。</p>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+<h2>个人简介</h2>
+<div class="card">
+具备扎实Python基础与机器学习理论能力，熟悉深度学习模型训练流程，
+具备从数据处理到模型优化的完整实践经验。
+</div>
+
+<h2>求职方向</h2>
+<div class="card">
+AI算法工程师 / 计算机视觉 / 深度学习工程方向
+</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+<h2>教育背景</h2>
+<div class="card">
+<b>湖南工商大学</b><br>
+人工智能专业（2023-2026）
+</div>
+
+<ul>
+<li>数据结构 / 机器学习 / 深度学习 / CV / NLP</li>
+<li>系统掌握AI基础理论 + 工程实践</li>
+<li>持续参与算法相关项目训练</li>
+</ul>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+<h2>专业技能</h2>
+<ul>
+<li>Python / C / Java</li>
+<li>PyTorch / TensorFlow</li>
+<li>机器学习 & 深度学习</li>
+<li>计算机视觉（检测/分类）</li>
+<li>Linux / Git / 数据分析</li>
+</ul>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page">
+<h2>项目经历</h2>
+<div class="card">
+<b>AI模型训练项目</b><br>
+参与数据预处理、模型训练、参数调优与实验分析全过程。
+</div>
+
+<div class="card">
+<b>算法实践</b><br>
+完成多个基础CV与ML任务，实现模型优化与性能提升。
+</div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page">
+<h2>荣誉与经历</h2>
+<ul>
+<li>国家励志奖学金</li>
+<li>统计建模竞赛奖项</li>
+<li>人工智能相关竞赛经历</li>
+<li>校园技术活动组织经验</li>
+</ul>
+</div>
+
+<!-- PAGE 7 -->
+<div class="page">
+<h2>联系方式</h2>
+<div class="card">
+📧 3529942782@qq.com<br>
+📱 19310393585<br>
+📍 湖南长沙
+</div>
+
+<p style="text-align:center;color:#1d4ed8">
+期待与您的交流
+</p>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+<button onclick="go(-1)">上一页</button>
+<button onclick="go(1)">下一页</button>
+</div>
+
+<script>
+let i=0;
+let pages=document.querySelectorAll(".page");
+
+function show(n){
+pages[i].classList.remove("active");
+i=i+n;
+if(i<0)i=0;
+if(i>=pages.length)i=pages.length-1;
+pages[i].classList.add("active");
+}
+
+function go(n){show(n);}
+</script>
+
+</body>
+</html>
